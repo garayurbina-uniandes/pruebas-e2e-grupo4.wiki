@@ -10,6 +10,10 @@
 ## Cypress
 | Pros | Contras |
 | -----| --------|
-| Interfaz gráfica que ayuda identificar los diferentes componente de una pagina web con sus respectivos id y clases    | Cypress no soporta el uso de dos navegadores al mismo tiempo, al menos no se encontró como hacerlo      |
+| Interfaz gráfica que ayuda identificar los diferentes componente de una pagina web con sus respectivos id y clases    | No se encontró la posibilidad del uso de dos navegadores al mismo tiempo para ejecutar pruebas |
 | Integración con IDE lo que permite tener ayudas para completar código y asegurar que la sintaxis es correcta |. |
+| Cypress toma capturas de pantalla de cada paso que ejecuta, lo que permite al ingeniero automatizador seguir de cerca la ejecución de las pruebas | |
+| No requiere el uso de sentencias wait, el framework tiene la capacidad de esperar por la ejecución de las sentencias      |. |
+| El framework asegura que el elemento a seleccionar esté visible mediante la función de scroll automático | |
+| Documentación extensiva y completa de cada uno de los comandos de la API | |
 
