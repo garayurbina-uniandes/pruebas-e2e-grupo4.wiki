@@ -13,7 +13,7 @@
 | Interfaz gráfica que ayuda identificar los diferentes componente de una pagina web con sus respectivos id y clases    | No se encontró la posibilidad del uso de dos navegadores al mismo tiempo para ejecutar pruebas |
 | Integración con IDE lo que permite tener ayudas para completar código y asegurar que la sintaxis es correcta | No soporta manejo y ejecución de múltiples pestañas en el navegador web |
 | Cypress toma capturas de pantalla de cada paso que ejecuta, lo que permite al ingeniero automatizador seguir de cerca la ejecución de las pruebas | Soporta únicamente Javascript para la codificación de casos de prueba |
-| No requiere el uso de sentencias wait, el framework tiene la capacidad de esperar por la ejecución de las sentencias      | Sin soporte para los navegadores Internet Explorer y Safari por el momento |
+| No requiere el uso de sentencias wait, el framework tiene la capacidad de esperar por la ejecución de las sentencias      | No tiene soporte para los navegadores Internet Explorer y Safari por el momento |
 | El framework asegura que el elemento a seleccionar esté visible mediante la función de scroll automático | |
 | Documentación extensiva y completa de cada uno de los comandos de la API | |
 
