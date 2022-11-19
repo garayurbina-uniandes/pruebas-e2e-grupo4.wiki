@@ -4,7 +4,11 @@
 
 | Pros | Contras |
 | -----| --------|
-
+| Permite generación de capturas de pantalla en navegadores en modo headless      |         |
+| Permite comparar y resaltar diferencias entre las capturas  |.     |
+| Permite configurar diferentes puntos de prueba para probar sitios responsive     |.   |. 
+| Utiliza selectores css para identificar que es lo que se desea capturar | |
+| Permite la ejecución de scripts pre captura | |
 ## ResembleJS
 
 | Pros | Contras |
