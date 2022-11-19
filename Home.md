@@ -1,5 +1,15 @@
 # Pros y Contras de Herramientas E2E Utilizadas
 
+## BackstopJS
+
+| Pros | Contras |
+| -----| --------|
+
+## ResembleJS
+
+| Pros | Contras |
+| -----| --------|
+
 ## Kraken
 | Pros | Contras |
 | -----| --------|
