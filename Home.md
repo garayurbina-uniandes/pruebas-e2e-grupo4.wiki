@@ -8,7 +8,7 @@
 | Permite comparar y resaltar diferencias entre las capturas  |.     |
 | Permite configurar diferentes puntos de prueba para probar sitios responsive     |.   |. 
 | Utiliza selectores css para identificar que es lo que se desea capturar | |
-| Permite la ejecución de scripts pre captura | |
+| Permite la ejecución de scripts pre captura con Puppeteer o ChromyJS para automatizar interacciones durante las pruebas | |
 ## ResembleJS
 
 | Pros | Contras |
