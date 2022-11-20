@@ -7,7 +7,7 @@
 | Permite generación de capturas de pantalla en navegadores en modo headless |  No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente         |
 | Permite comparar y resaltar diferencias entre las capturas  | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación    | 
 | Es una herramienta de código abierto lo que permite que todo el que la necesite pueda utilizarla o contribuir a su desarrollo     | Soporte únicamente para ejecutar pruebas sobre el navegador Chrome, para otros navegadores se apoya en otras librerías como Playwright    | 
-| Contiene ayudas para la generación de reportes, no es necesario construirlo desde cero | |
+| Contiene ayudas para la generación de reportes, no es necesario construirlo desde cero | Definir el oráculo para la comparación de imágenes puede ser complejo ya que el criterio suele cambiar dependiendo de los pasos y escenarios ejecutados |
 | Permite la ejecución de scripts pre captura con Puppeteer o ChromyJS para automatizar interacciones durante las pruebas | |
 
 ## ResembleJS
