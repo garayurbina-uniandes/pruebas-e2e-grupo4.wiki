@@ -15,6 +15,7 @@
 | -----| --------|
 | Librería independiente de node que no requiere de canvas ni otras librerías binarias | No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente |
 |.     | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación
+| Permite la generación de reportes en formato HTML | La estrcutura del reporte debe configurarse enteramente mediante código HTML y CSS, no incluye plantillas ni ayudas adicionales
 
 ## Kraken
 | Pros | Contras |
