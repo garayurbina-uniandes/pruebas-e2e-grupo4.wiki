@@ -6,16 +6,18 @@
 | -----| --------|
 | Permite generación de capturas de pantalla en navegadores en modo headless |  No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente         |
 | Permite comparar y resaltar diferencias entre las capturas  | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación    |
-| Permite configurar diferentes puntos de prueba para probar sitios responsive     |.   |. 
+| Es una herramienta de código abierto lo que permite que todo el que la necesite pueda utilizarla o contribuir a su desarrollo     |.   |. 
 | Contiene ayudas para la generación de reportes, no es necesario construirlo desde cero | |
 | Permite la ejecución de scripts pre captura con Puppeteer o ChromyJS para automatizar interacciones durante las pruebas | |
+
 ## ResembleJS
 
 | Pros | Contras |
 | -----| --------|
 | Librería independiente de node que no requiere de canvas ni otras librerías binarias | No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente |
-|Librería de código abierto, accesible para todo el que la necesite utilizar     | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación
+| Es una herramienta de código abierto lo que permite que todo el que la necesite pueda utilizarla o contribuir a su desarrollo       | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación
 | Permite la generación de reportes en formato HTML | La estrucutura del reporte debe configurarse enteramente mediante código HTML y CSS, no incluye plantillas ni ayudas adicionales
+| Al tratarse de una librería pequeña brinda gran flexibilidad y es posible integrarla con facilidad a numerosos proyectos 
 
 ## Kraken
 | Pros | Contras |
@@ -24,7 +26,6 @@
 | Permite ejecutar pruebas en paralelo definiendo usuarios en los archivos feature | En código no está tipada, por lo que no se puede saber que estructura tienen algunas funcionalidades, ni que reciben como parámetro o devuelven  |
 | Permite conectar ejecución de pruebas con diferentes usuarios, de manera que cuando una prueba termine o alcance un paso deseado, se inicie la prueba siguiente | Poca o inexistente documentación |
 | Comparado con Cypress, tiene mayor estabilidad en la ejecución de las pruebas, no se presentan errores aleatorios o esporádicos | Está construido sobre librerías de Javascript que evolucionan muy rápido sobre el tiempo, requiere un gran esfuerzo de soporte para mantenerse al día |
-|Al tratarse de una librería pequeña brinda gran flexibilidad y es posible integrarla con facilidad a numerosos proyectos   |.    |
 
 ## Cypress
 | Pros | Contras |
