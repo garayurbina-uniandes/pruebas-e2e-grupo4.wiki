@@ -4,10 +4,10 @@
 
 | Pros | Contras |
 | -----| --------|
-| Permite generación de capturas de pantalla en navegadores en modo headless |         |
-| Permite comparar y resaltar diferencias entre las capturas  |     |
+| Permite generación de capturas de pantalla en navegadores en modo headless |  No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente         |
+| Permite comparar y resaltar diferencias entre las capturas  | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación    |
 | Permite configurar diferentes puntos de prueba para probar sitios responsive     |.   |. 
-| Utiliza selectores css para identificar que es lo que se desea capturar | |
+| Contiene ayudas para la generación de reportes, no es necesario construirlo desde cero | |
 | Permite la ejecución de scripts pre captura con Puppeteer o ChromyJS para automatizar interacciones durante las pruebas | |
 ## ResembleJS
 
@@ -15,7 +15,7 @@
 | -----| --------|
 | Librería independiente de node que no requiere de canvas ni otras librerías binarias | No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente |
 |Librería de código abierto, accesible para todo el que la necesite utilizar     | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación
-| Permite la generación de reportes en formato HTML | La estrcutura del reporte debe configurarse enteramente mediante código HTML y CSS, no incluye plantillas ni ayudas adicionales
+| Permite la generación de reportes en formato HTML | La estrucutura del reporte debe configurarse enteramente mediante código HTML y CSS, no incluye plantillas ni ayudas adicionales
 
 ## Kraken
 | Pros | Contras |
