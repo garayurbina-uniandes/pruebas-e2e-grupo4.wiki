@@ -13,7 +13,7 @@
 
 | Pros | Contras |
 | -----| --------|
-| Librería independiente de node que no requiere de canvas ni otras librerías binarias | |
+| Librería independiente de node que no requiere de canvas ni otras librerías binarias | No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente |
 
 ## Kraken
 | Pros | Contras |
