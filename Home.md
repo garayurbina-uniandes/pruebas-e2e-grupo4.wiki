@@ -4,8 +4,8 @@
 
 | Pros | Contras |
 | -----| --------|
-| Permite generación de capturas de pantalla en navegadores en modo headless      |         |
-| Permite comparar y resaltar diferencias entre las capturas  |.     |
+| Permite generación de capturas de pantalla en navegadores en modo headless |         |
+| Permite comparar y resaltar diferencias entre las capturas  |     |
 | Permite configurar diferentes puntos de prueba para probar sitios responsive     |.   |. 
 | Utiliza selectores css para identificar que es lo que se desea capturar | |
 | Permite la ejecución de scripts pre captura con Puppeteer o ChromyJS para automatizar interacciones durante las pruebas | |
@@ -14,7 +14,7 @@
 | Pros | Contras |
 | -----| --------|
 | Librería independiente de node que no requiere de canvas ni otras librerías binarias | No tiene interfaz gráfica todas las interacciones deben realizarse a nivel de código fuente |
-|.     |. Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación
+|.     | Requiere conocimiento de Javascript, no es posible ejecutar instrucciones en otros lenguajes de programación
 
 ## Kraken
 | Pros | Contras |
