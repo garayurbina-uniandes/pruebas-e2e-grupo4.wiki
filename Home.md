@@ -24,6 +24,7 @@
 | Permite ejecutar pruebas en paralelo definiendo usuarios en los archivos feature | En código no está tipada, por lo que no se puede saber que estructura tienen algunas funcionalidades, ni que reciben como parámetro o devuelven  |
 | Permite conectar ejecución de pruebas con diferentes usuarios, de manera que cuando una prueba termine o alcance un paso deseado, se inicie la prueba siguiente | Poca o inexistente documentación |
 | Comparado con Cypress, tiene mayor estabilidad en la ejecución de las pruebas, no se presentan errores aleatorios o esporádicos | Está construido sobre librerías de Javascript que evolucionan muy rápido sobre el tiempo, requiere un gran esfuerzo de soporte para mantenerse al día |
+|Al tratarse de una librería pequeña brinda gran flexibilidad y es posible integrarla con facilidad a numerosos proyectos   |.    |
 
 ## Cypress
 | Pros | Contras |
