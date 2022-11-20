@@ -1,3 +1,7 @@
+# Semana 6
+
+[Video de resultados de la semana](https://uniandes-my.sharepoint.com/:v:/g/personal/j_garay_uniandes_edu_co/ET11JKL63VFAgTzPO2Sd4aoBCD22LodX56W8l8cOJoDm4w?e=Shyjpx)
+
 # Pros y Contras de Herramientas E2E Utilizadas
 
 ## BackstopJS
