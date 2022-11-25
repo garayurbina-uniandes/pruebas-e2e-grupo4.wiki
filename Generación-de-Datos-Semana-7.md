@@ -10,4 +10,27 @@ Posteriormente creamos un API que nos permita exponer los datos y obtenerlos des
 
 Para integrar los datos en las pruebas E2E de Cypress, utilizamos la función fetch de javascript que nos entrega una lista de objetos, de la cual seleccionamos uno al azar y almacenamos los datos en una variable para que puedan ser consumidos desde la ejecución de las pruebas. El valor obtenido para las pruebas es dinámico, lo que significa que en cada ejecución se obtiene un valor diferente al anterior.
 
+```javascript
+let randomPool;
+    (async function () {
+        try {
+            const response = await fetch(`https://my.api.mockaroo.com/ghost_pseudo_random.json?key=ee6cfdb0`);
+            let  responseJson = await response.json();
+            randomPool = getRandomPool(responseJson);
+            console.log(randomPool)
+        } catch (error) {
+            console.log('That did not go well.')
+            throw error
+        }
+    })().catch( e => { console.error(e) })
+```
+Finalmente, hacemos el llamado de los valores que deseamos ingresar a las pruebas a través del nombre del atributo
+
+```javascript
+randomPool['single_word']
+randomPool['bad_string']
+```
+
+Con esta estrategia se definieron 30 escenarios que pueden visualizarse en el [Documento de Escenarios de generación de datos](https://uniandes-my.sharepoint.com/:x:/g/personal/j_garay_uniandes_edu_co/ER_QXl0DOlNJi0rSzdDqt2sBU0MXkYkpILBUVfa7qYhQ1g?e=X4vKGq) y para cada escenario se construyó un archivo de pruebas en cypress 
+
 
