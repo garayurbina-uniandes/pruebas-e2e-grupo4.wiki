@@ -1,6 +1,14 @@
 ## Pool de Datos pseudo-aleatorio (Dinámico)
 
-Para la generación de datos pseudo-aleatorios identificamos los tipos de datos más utilizados en los formularios de la aplicación de Ghost, con esta información realizamos la creación de un schema en Mockaroo
+Para la generación de datos pseudo-aleatorios identificamos los tipos de datos más utilizados en los formularios de Páginas, Entradas y Etiquetas de la aplicación de Ghost, en la siguiente lista se enumeran los hallazgos:
+
+* Títulos
+* Descripciones
+* Fechas
+* URLs
+* Colores en formato Hex
+
+Con esta información realizamos la creación de un schema en Mockaroo para generar un pool de datos basado en las características de los formularios de la aplicación
 
 ![image](https://user-images.githubusercontent.com/90536777/203899195-37226565-4f9f-429c-baab-4a217c45669c.png)
 
