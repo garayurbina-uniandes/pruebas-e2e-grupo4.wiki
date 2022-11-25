@@ -25,9 +25,7 @@ let randomPool;
             const response = await fetch(`https://my.api.mockaroo.com/ghost_pseudo_random.json?key=ee6cfdb0`);
             let  responseJson = await response.json();
             randomPool = getRandomPool(responseJson);
-            console.log(randomPool)
         } catch (error) {
-            console.log('That did not go well.')
             throw error
         }
     })().catch( e => { console.error(e) })
