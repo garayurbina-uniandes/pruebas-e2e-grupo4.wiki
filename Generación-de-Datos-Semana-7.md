@@ -30,7 +30,7 @@ let randomPool;
         }
     })().catch( e => { console.error(e) })
 ```
-Finalmente, hacemos el llamado de los valores que deseamos ingresar a las pruebas a través del nombre del atributo
+Finalmente, hacemos el llamado de los valores que deseamos ingresar a las pruebas a través del nombre del atributo que definimos previamente en el schema de Mockaroo
 
 ```javascript
 randomPool['single_word']
