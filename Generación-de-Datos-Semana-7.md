@@ -6,6 +6,8 @@ Para ejecutar los escenarios se requiere realizar una instalación limpia de Gho
 
 * Ghost 3.41.1
   ```bash
+  docker stop ghost_3.41.1
+  docker rm ghost_3.41.1
   docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.1 ghost:3.41.1
   ```
 Posteriormente en la carpeta de cypress ejecutar el comando
@@ -16,7 +18,7 @@ Esto ejecutará automáticamente y en el orden requerido los test pseudo-aleator
 ```bash
 npm run open
 ```
-Los archivos de pruebas pueden encontrarse en la carpeta cypress/e2e/pseudoRandom
+Los archivos de pruebas pueden encontrarse en la carpeta cypress/e2e/pseudoRandom, es importante que se ejecute primero el test pa00-register que es el que realiza el registro del usuario
 
 ### Estrategia utilizada para la implementación de los escenarios
 
