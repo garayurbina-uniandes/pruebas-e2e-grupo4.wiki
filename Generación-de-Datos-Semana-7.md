@@ -16,6 +16,7 @@ Esto ejecutará automáticamente y en el orden requerido los test pseudo-aleator
 ```bash
 npm run open
 ```
+Los archivos de pruebas pueden encontrarse en la carpeta cypress/e2e/pseudoRandom
 
 ### Estrategia utilizada para la implementación de los escenarios
 
