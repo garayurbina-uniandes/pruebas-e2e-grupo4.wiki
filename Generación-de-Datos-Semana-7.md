@@ -1,5 +1,24 @@
 ## Pool de Datos pseudo-aleatorio (Dinámico)
 
+### Ejecución de pruebas Generación pseudo-aleatoria
+
+Para ejecutar los escenarios se requiere realizar una instalación limpia de Ghost
+
+* Ghost 3.41.1
+  ```bash
+  docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.1 ghost:3.41.1
+  ```
+Posteriormente en la carpeta de cypress ejecutar el comando
+  ```bash
+  npm run test:pseudo-random
+  ```
+Esto ejecutará automáticamente y en el orden requerido los test pseudo-aleatorios. Si se presenta algún problema también es posible ejecutar los test individualmente utilizando la interfaz gráfica de cypress mediante el comando:
+```bash
+npm run open
+```
+
+### Estrategia utilizada para la implementación de los escenarios
+
 Para la generación de datos pseudo-aleatorios identificamos los tipos de datos más utilizados en los formularios de Páginas, Entradas y Etiquetas de la aplicación de Ghost, en la siguiente lista se enumeran los hallazgos:
 
 * Títulos
