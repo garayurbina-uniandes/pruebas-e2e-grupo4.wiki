@@ -1,3 +1,8 @@
+# Semana 7
+
+Estrategias de generación de datos:
+https://github.com/garayurbina-uniandes/pruebas-e2e-grupo4/wiki/Generaci%C3%B3n-de-Datos-Semana-7
+
 # Semana 6
 
 [Video de resultados de la semana](https://uniandes-my.sharepoint.com/:v:/g/personal/j_garay_uniandes_edu_co/ET11JKL63VFAgTzPO2Sd4aoBCD22LodX56W8l8cOJoDm4w?e=Shyjpx)
