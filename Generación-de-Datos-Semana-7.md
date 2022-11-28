@@ -62,3 +62,49 @@ randomPool['bad_string']
 Con esta estrategia se definieron 30 escenarios que pueden visualizarse en el [Documento de Escenarios de generación de datos](https://uniandes-my.sharepoint.com/:x:/g/personal/j_garay_uniandes_edu_co/ER_QXl0DOlNJi0rSzdDqt2sBU0MXkYkpILBUVfa7qYhQ1g?e=X4vKGq) y para cada escenario se construyó un archivo de pruebas en cypress, estos archivos pueden visualizarse en la [siguiente ubicación](https://github.com/garayurbina-uniandes/pruebas-e2e-grupo4/tree/s7-pseudo-random/cypress/cypress/e2e/pseudoRandom)
 
 
+## Datos aleatorios
+
+### Ejecución de pruebas generación aleatoria
+
+Para ejecutar los escenarios se requiere realizar una instalación limpia de Ghost. En este caso las pruebas aleatorias necesitan tener Ghost corriendo en dos puertos diferentes, en uno de ellos se ejecutan las pruebas de registro e inicio de sesión y en el otro se ejecutan las pruebas de creación de página.
+
+Para las pruebas de creación de página es necesario realizar un login exitoso, es por esto que al incio de cada una de estas pruebas se hace un login con datos definidos,el usuario con el login se crea al inicio de la ejecución del todas las pruebas aleatorias.
+
+* Instalación nueva de Ghost versión 3.41.1 accesible desde el puerto 2372 y 2373.
+  ```bash
+  docker run -d -e url=http://localhost:2372 -p 2372:2368 --name ghost_3.41.1_register ghost:3.41.1
+  docker run -d -e url=http://localhost:2373 -p 2373:2368 --name ghost_3.41.1_page ghost:3.41.1
+  ```
+Posteriormente en la carpeta de cypress ejecutar el comando
+  ```bash
+  npm run test:random
+  ```
+Esto ejecutará automáticamente y en el orden requerido los test aleatorios. Si se presenta algún problema también es posible ejecutar los test individualmente utilizando la interfaz gráfica de cypress mediante el comando:
+```bash
+npm run open
+```
+Los archivos de pruebas pueden encontrarse en la carpeta cypress/e2e/random, es importante que se ejecute primero el test al-a-register-user que es el que realiza el registro del usuario utilizado en las pruebas de creación de página.
+
+### Estrategia utilizada para la implementación de los escenarios
+
+Para la generación de datos aleatorios identificamos los tipos de datos más utilizados en los formularios de Páginas, Entradas y Etiquetas de la aplicación de Ghost, en la siguiente lista se enumeran los hallazgos:
+
+* Títulos
+* Descripciones
+* Fechas
+* URLs
+* Colores en formato Hex
+
+Para generar los datos de una forma aleatoria en las categorías mencionadas anteriormente se utiliza la librería [Faker.js](https://fakerjs.dev/api/) versión 7.6.0. Para generar el dato basta con importar la libreria faker y llamar la categoría de datos que se necesita.
+
+import { faker } from '@faker-js/faker';
+
+const randomName = faker.name.fullName(); // Rowan Nikolaus
+const randomEmail = faker.internet.email(); // Kassandra.Haley@erich.biz
+
+(Código tomado de la documetación de Faker)
+
+Con esta estrategia se definieron 33 escenarios que pueden visualizarse en el [Documento de Escenarios de generación de datos](https://uniandes-my.sharepoint.com/:x:/g/personal/j_garay_uniandes_edu_co/ER_QXl0DOlNJi0rSzdDqt2sBU0MXkYkpILBUVfa7qYhQ1g?e=X4vKGq) y para cada escenario se construyó un archivo de pruebas en cypress, estos archivos pueden visualizarse en la [siguiente ubicación](https://github.com/garayurbina-uniandes/pruebas-e2e-grupo4/tree/s7-pseudo-random/cypress/cypress/e2e/random)
+
+
+
