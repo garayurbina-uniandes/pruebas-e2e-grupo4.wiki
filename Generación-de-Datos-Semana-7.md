@@ -97,10 +97,10 @@ Para la generación de datos aleatorios identificamos los tipos de datos más ut
 
 Para generar los datos de una forma aleatoria en las categorías mencionadas anteriormente se utiliza la librería [Faker.js](https://fakerjs.dev/api/) versión 7.6.0. Para generar el dato basta con importar la libreria faker y llamar la categoría de datos que se necesita.
 
-import { faker } from '@faker-js/faker';
+`import { faker } from '@faker-js/faker';
 
 const randomName = faker.name.fullName(); // Rowan Nikolaus
-const randomEmail = faker.internet.email(); // Kassandra.Haley@erich.biz
+const randomEmail = faker.internet.email(); // Kassandra.Haley@erich.biz`
 
 (Código tomado de la documetación de Faker)
 
