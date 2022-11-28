@@ -97,14 +97,15 @@ Para la generación de datos aleatorios identificamos los tipos de datos más ut
 
 Para generar los datos de una forma aleatoria en las categorías mencionadas anteriormente se utiliza la librería [Faker.js](https://fakerjs.dev/api/) versión 7.6.0. Para generar el dato basta con importar la libreria faker y llamar la categoría de datos que se necesita.
 
-`import { faker } from '@faker-js/faker';
+```import { faker } from '@faker-js/faker';
 
 const randomName = faker.name.fullName(); // Rowan Nikolaus
-const randomEmail = faker.internet.email(); // Kassandra.Haley@erich.biz`
+const randomEmail = faker.internet.email(); // Kassandra.Haley@erich.biz
+```
 
 (Código tomado de la documetación de Faker)
 
-Con esta estrategia se definieron 33 escenarios que pueden visualizarse en el [Documento de Escenarios de generación de datos](https://uniandes-my.sharepoint.com/:x:/g/personal/j_garay_uniandes_edu_co/ER_QXl0DOlNJi0rSzdDqt2sBU0MXkYkpILBUVfa7qYhQ1g?e=X4vKGq) y para cada escenario se construyó un archivo de pruebas en cypress, estos archivos pueden visualizarse en la [siguiente ubicación](https://github.com/garayurbina-uniandes/pruebas-e2e-grupo4/tree/s7-pseudo-random/cypress/cypress/e2e/random)
+Con esta estrategia se definieron 33 escenarios que pueden visualizarse en el [Documento de Escenarios de generación de datos](https://uniandes-my.sharepoint.com/:x:/g/personal/j_garay_uniandes_edu_co/ER_QXl0DOlNJi0rSzdDqt2sBU0MXkYkpILBUVfa7qYhQ1g?e=X4vKGq) y para cada escenario se construyó un describe que tiene un id de pruebas en cypress distribuidos en varios archivos, estos archivos pueden visualizarse en la [siguiente ubicación](https://github.com/garayurbina-uniandes/pruebas-e2e-grupo4/tree/s7-pseudo-random/cypress/cypress/e2e/random)
 
 
 
