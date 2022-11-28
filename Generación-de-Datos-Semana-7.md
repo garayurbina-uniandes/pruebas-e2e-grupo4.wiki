@@ -137,7 +137,7 @@ Para la ejecución los escenarios se requiere realizar una instalación limpia d
 
 ### Estrategia utilizada para la implementación de los escenarios
 
-Para la generación de datos se utilizo la herramienta Mockaroo, en esta ocasión se utilizón un pull de datos genérico trantando de abarcar todas las posibilidad en cuanto a cantidad de datos que puede recibir los campos de los formulario relacionado a las entidades de Post, Login y Registro en Ghost. Se usaron diferentes tipos de datos string usando varias configuraciones y haciendo uso de las funcionalidades de Mockaroo y las propiedades definidas fueron las siguientes.
+Para la generación de datos se utilizo la herramienta Mockaroo, en esta ocasión se utilizón un pull de datos genérico trantando de abarcar todas las posibilidad en cuanto a cantidad de datos que puede recibir los campos de los formulario relacionado a las entidades de Post, Login y Registro en Ghost. Se usaron diferentes tipos de datos string usando varias configuraciones y haciendo uso de las funcionalidades de Mockaroo, también se redujo la posibilidad de generar datos vacíos a 0% con el objetivo de evitar errores con Cypress ya que éste no acepta este tipo de datos, para reemplazar esto se hizo uso de la funcion clear() para emular campos vacíos. Las propiedades definidas fueron las siguientes.
 
 * stringValid
 * stringBig
