@@ -3,6 +3,27 @@
 Estrategias de generación de datos:
 https://github.com/garayurbina-uniandes/pruebas-e2e-grupo4/wiki/Generaci%C3%B3n-de-Datos-Semana-7
 
+## Mockaroo
+
+Pros​ | Contras​
+-- | --
+Fácil de utilizar, permite generar datos rápidamente,  apropiada para escenarios que requieran pruebas con grandes volúmenes de datos​ | Requiere la creación de una cuenta para su uso​
+Permite generar datos de acuerdo con numerosos formatos y tipos que se asemejan a datos de escenarios del mundo real.​ | No se garantiza que los datos sean únicos lo que puede dar lugar a escenarios repetidos​
+Permite realizar integraciones con API Rest y bases de datos SQL, lo que le da gran versatilidad para su uso en diferentes contextos​ | No es posible generar datos con una cantidad específica de caracteres de forma simple​
+Permite personalizar los datos que se van a generar para acoplarlos mejor a los escenarios de prueba​ | ​
+
+</div>
+
+## Faker JS
+
+Pros​ | Contras​
+-- | --
+Gran variedad de tipo de datos que permiten llenar diferentes componentes de entrada en los formularios​ | Los datos generados por faker.js no son reales, por lo que es posible que no representen con precisión los datos que se encontrarían en un escenario del mundo real.​
+Fácil implementación, lo cual permite al desarrollador realizar integración en la codificación de las pruebas​ | Faker.js es una herramienta de terceros, por lo que no siempre se garantiza que esté actualizado o que funcione con las últimas versiones​
+Buena documentación, permitiendo buscar la correcta implementación de los diferentes tipos de datos que maneja Faker​ | ​
+
+</div>
+
 # Semana 6
 
 [Video de resultados de la semana](https://uniandes-my.sharepoint.com/:v:/g/personal/j_garay_uniandes_edu_co/ET11JKL63VFAgTzPO2Sd4aoBCD22LodX56W8l8cOJoDm4w?e=Shyjpx)
